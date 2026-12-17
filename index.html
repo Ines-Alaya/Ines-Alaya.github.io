@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inès Alaya</title>
+<meta name="claude:search" content="Academic homepage of Inès Alaya, a computer science researcher working on swarm intelligence and multi-objective combinatorial optimization. It lists her research themes, PhD and master's students, full publication list, editorial and reviewing service, and contact details. A quiet single-column academic site with a sidebar menu, a serif display face and a teal accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout: sticky side rail of section links, one reading column of at most 68ch. */
+:root{
+  --bg:#fbfbf9; --surface:#ffffff; --ink:#16202b; --muted:#5b6977;
+  --line:#e3e6e4; --accent:#0f5f63; --accent-soft:#e8f1f0;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1518; --surface:#161e22; --ink:#e7ecec; --muted:#9bacb1;
+  --line:#26323a; --accent:#63c3c0; --accent-soft:#152a2b; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0f1518; --surface:#161e22; --ink:#e7ecec; --muted:#9bacb1;
+  --line:#26323a; --accent:#63c3c0; --accent-soft:#152a2b; color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent}
+a:hover{border-bottom-color:currentColor}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+h1,h2,h3{font-family:var(--display);font-weight:500;text-wrap:balance;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.shell{max-width:1060px;margin:0 auto;padding:0 20px 80px;display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:900px){.shell{grid-template-columns:180px minmax(0,1fr);gap:56px;padding-top:8px}}
+.rail{display:none}
+@media(min-width:900px){
+ .rail{display:block;position:sticky;top:0;align-self:start;padding-top:72px;font-size:13.5px;letter-spacing:.02em}
+ .rail a{display:block;color:var(--muted);padding:5px 0;border:0}
+ .rail a:hover{color:var(--accent)}
+}
+.col{min-width:0}
+</style>
+
+<div class="shell">
+<nav class="rail" aria-label="Sections">
+  <a href="#about">About</a>
+  <a href="#research">Research</a>
+  <a href="#students">Students</a>
+  <a href="#publications">Publications</a>
+  <a href="#service">Service</a>
+  <a href="#teaching">Teaching</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main class="col">
+
+<style>
+.head{padding:56px 0 28px;border-bottom:1px solid var(--line);display:flex;gap:32px;align-items:flex-start;flex-wrap:wrap}
+.head h1{font-size:clamp(2.1rem,5vw,2.9rem);line-height:1.1;letter-spacing:-.015em}
+.head .role{font-size:1.05rem;color:var(--ink);margin-top:10px}
+.head .affil{color:var(--muted);font-size:.93rem;margin-top:6px;line-height:1.5}
+.head .who{flex:1 1 320px;min-width:0}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px;font-size:.9rem}
+.trail{flex:0 0 auto;margin-top:6px}
+@media(max-width:620px){.trail{display:none}}
+</style>
+<header class="head">
+  <div class="who">
+    <h1>Inès Alaya</h1>
+    <div class="role">Associate Professor of Computer Science</div>
+    <div class="affil">
+      Université Paris Nanterre, UFR SEGMI<br>
+      LAMSADE (UMR CNRS 7243), Université Paris Dauphine – PSL
+    </div>
+    <div class="links">
+      <a href="mailto:ialaya@parisnanterre.fr">ialaya@parisnanterre.fr</a>
+      <a href="https://scholar.google.com/citations?user=EOi-OeYAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://orcid.org/0000-0002-7037-3326">ORCID</a>
+      <a href="https://www.webofscience.com/wos/author/record/RTN-8202-2026">Web of Science</a>
+      <a href="https://dblp.uni-trier.de/pid/70/2328.html">DBLP</a>
+    </div>
+  </div>
+  <svg class="trail" width="150" height="112" viewBox="0 0 150 112" role="img" aria-label="A graph whose edges have different thicknesses, as pheromone trails of different strengths.">
+    <g fill="none" stroke="var(--accent)" stroke-linecap="round" opacity=".85">
+      <path d="M20 92 L54 60" stroke-width="5"/>
+      <path d="M54 60 L96 44" stroke-width="4"/>
+      <path d="M96 44 L132 20" stroke-width="3"/>
+      <path d="M20 92 L70 96" stroke-width="1.2" opacity=".45"/>
+      <path d="M70 96 L96 44" stroke-width="1.6" opacity=".5"/>
+      <path d="M54 60 L62 22" stroke-width="1" opacity=".4"/>
+      <path d="M62 22 L132 20" stroke-width="1.2" opacity=".4"/>
+      <path d="M70 96 L132 20" stroke-width=".8" opacity=".3"/>
+    </g>
+    <g fill="var(--bg)" stroke="var(--accent)" stroke-width="1.8">
+      <circle cx="20" cy="92" r="5"/><circle cx="54" cy="60" r="5"/>
+      <circle cx="96" cy="44" r="5"/><circle cx="132" cy="20" r="5"/>
+      <circle cx="70" cy="96" r="4"/><circle cx="62" cy="22" r="4"/>
+    </g>
+  </svg>
+</header>
+
+<style>
+section{padding:38px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+section>h2{font-size:.82rem;font-family:var(--body);font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:16px}
+.prose{max-width:68ch}
+.prose p{margin:0 0 14px}
+.prose p:last-child{margin-bottom:0}
+</style>
+
+<section id="about">
+  <h2>About</h2>
+  <div class="prose">
+    <p>I am an associate professor at Université Paris Nanterre and an associate researcher at LAMSADE, Université Paris Dauphine – PSL. I design metaheuristics inspired by social insects — ant colonies and bee colonies — for combinatorial optimization problems that are too large or too constrained to solve exactly.</p>
+    <p>Most of my work concerns <em>multi-objective</em> problems, where there is no single best solution but a set of trade-offs to approximate well, both in convergence and in diversity. More recently I have been working on what machine learning can bring to this kind of search: predicting which decisions are promising, learning heuristics rather than hand-designing them, and using learned models as evaluation oracles.</p>
+    <p>Before moving to France I was an associate professor at the National School of Computer Science (ENSI), University of Manouba, Tunisia, where I headed the Artificial Intelligence track. I received my PhD in 2009 from Université Claude Bernard Lyon 1 and the University of Manouba, under the supervision of Christine Solnon and Khaled Ghédira.</p>
+  </div>
+</section>
+
+<style>
+.themes{display:grid;gap:22px;grid-template-columns:1fr}
+@media(min-width:700px){.themes{grid-template-columns:1fr 1fr;gap:26px 40px}}
+.theme h3{font-size:1.12rem;margin-bottom:6px}
+.theme p{margin:0;color:var(--muted);font-size:.95rem}
+.theme .tags{margin-top:8px;font-size:.82rem;color:var(--accent)}
+</style>
+<section id="research">
+  <h2>Research</h2>
+  <div class="themes">
+    <div class="theme">
+      <h3>Multi-objective optimization</h3>
+      <p>Generic multi-colony ACO frameworks, search guided by quality indicators such as hypervolume and the ε-indicator, decomposition and gradual weight generation, Pareto local search, and performance assessment.</p>
+      <div class="tags">m-ACO · IBACO · Gw-ACO</div>
+    </div>
+    <div class="theme">
+      <h3>Ant colony optimization</h3>
+      <p>Which components should carry pheromone, how to hybridize with local search and Lagrangian relaxation, and how to replace repeated construction by pheromone-guided improvement on large instances.</p>
+      <div class="tags">Ant-Knapsack · Ant-PLS · Ant-ILS</div>
+    </div>
+    <div class="theme">
+      <h3>Bee colony algorithms</h3>
+      <p>Decomposition-based artificial bee colony methods for vehicle routing, flexible job shop scheduling and car pooling, including hybridization with simulated annealing in the onlooker phase.</p>
+      <div class="tags">Bee-route · Gw-ABC · HD-MOABC</div>
+    </div>
+    <div class="theme">
+      <h3>Learning and metaheuristics</h3>
+      <p>Graph neural networks that steer ant colony search, evolutionary multi-objective feature selection, large language models for automatic heuristic design, and Monte Carlo search applied to quantum circuit optimization.</p>
+      <div class="tags">GNN-ACO · GMM-PACO · BeeRNA</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tbl{width:100%;border-collapse:collapse;font-size:.92rem}
+.tbl th{text-align:left;font-weight:600;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:0 14px 8px 0;border-bottom:1px solid var(--line)}
+.tbl td{padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.tbl .when{color:var(--muted);white-space:nowrap}
+.wrap{overflow-x:auto}
+.sub{font-size:.95rem;color:var(--muted);margin:20px 0 0;max-width:68ch}
+.sub strong{color:var(--ink);font-weight:600}
+h3.minor{font-size:1rem;margin:26px 0 10px}
+</style>
+<section id="students">
+  <h2>Students</h2>
+  <div class="wrap">
+  <table class="tbl">
+    <thead><tr><th>PhD student</th><th>Period</th><th>Topic</th></tr></thead>
+    <tbody>
+      <tr><td>Aziz Dhif</td><td class="when">from 2027</td><td>Monte Carlo search for quantum circuits (funded by the SAMQAE project)</td></tr>
+      <tr><td>Majdi Nciri</td><td class="when">since 2022</td><td>Machine learning and ant colony optimization for multi-objective problems</td></tr>
+      <tr><td>Samia Sammoud</td><td class="when">2019–2025</td><td>New metaheuristic approaches for combinatorial optimization</td></tr>
+      <tr><td>Mouna Bouzid</td><td class="when">2018–2022</td><td>Bee colony optimization for multi-objective problems</td></tr>
+      <tr><td>Jamila Sassi</td><td class="when">2017–2022</td><td>Bee colony optimization for transportation problems</td></tr>
+      <tr><td>Wiem Zouari</td><td class="when">2016–2022</td><td>Hybrid ant colony algorithms for combinatorial optimization</td></tr>
+      <tr><td>Imen Ben Mansour</td><td class="when">2014–2018</td><td>Metaheuristics for the multi-objective knapsack problem</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3 class="minor">Master's students</h3>
+  <p class="sub">At LAMSADE, with Tristan Cazenave: <strong>Aziz Dhif</strong> (2025–26, LLMs for multi-objective optimization, continuing as a PhD from January 2027), <strong>Mehyar Mlaweh</strong> (2024–25, RNA inverse folding with artificial bee colony), <strong>Anna Krysta</strong> (2024–25, Pareto-based ACO for feature selection). With Sana Ben Hamida and Sonia Guehis: <strong>Baptiste Geisenberger</strong> (2024–25, client selection for federated learning).</p>
+  <p class="sub">At ENSI, Tunisia: <strong>Jihene Balhoudi</strong> (2021–22, multi-objective feature selection with ACO), and six further master's students between 2006 and 2022, including a research internship at InstaDeep on reinforcement learning for vehicle routing.</p>
+</section>
+
+<style>
+.pubgroup{margin-top:22px}
+.pubgroup:first-of-type{margin-top:0}
+.pubgroup h3{font-size:1rem;margin-bottom:10px}
+ol.pubs{list-style:none;margin:0;padding:0;counter-reset:p}
+ol.pubs li{position:relative;padding:0 0 0 46px;margin-bottom:13px;font-size:.93rem;line-height:1.55}
+ol.pubs li::before{counter-increment:p;content:"[" attr(data-k) counter(p) "]";position:absolute;left:0;top:0;color:var(--accent);font-size:.8rem;font-variant-numeric:tabular-nums;padding-top:2px}
+ol.pubs em{color:var(--muted);font-style:italic}
+.me{font-weight:600}
+.rank{display:inline-block;margin-left:5px;font-size:.73rem;color:var(--accent);border:1px solid var(--line);border-radius:3px;padding:0 5px;background:var(--accent-soft)}
+.note{font-size:.85rem;color:var(--muted);margin:0 0 18px}
+</style>
+<section id="publications">
+  <h2>Publications</h2>
+  <p class="note">Supervised students are marked with a dagger (†). CORE conference ranks are shown where they apply. The complete list is also on <a href="https://scholar.google.com/citations?user=EOi-OeYAAAAJ&amp;hl=en">Google Scholar</a> and <a href="https://dblp.uni-trier.de/pid/70/2328.html">DBLP</a>.</p>
+
+  <div class="pubgroup">
+    <h3>Journal articles</h3>
+    <ol class="pubs">
+      <li data-k="J">S. Sammoud†, <span class="me">I. Alaya</span>, M. Tagina. A new ant stridulation-based local search for combinatorial optimization problems. <em>Evolutionary Intelligence</em>, 18:102, 2025.</li>
+      <li data-k="J">J. Sassi†, <span class="me">I. Alaya</span>, P. Borne, M. Tagina. A decomposition-based artificial bee colony algorithm for the multi-objective flexible job shop scheduling problem. <em>Engineering Optimization</em>, 54(3):524–538, 2022.</li>
+      <li data-k="J">M. Bouzid†, <span class="me">I. Alaya</span>, M. Tagina. A new artificial bee colony algorithm using a gradual weight method for the bi-objective traveling salesman problems. <em>Evolutionary Intelligence</em>, 15:2077–2088, 2022.</li>
+      <li data-k="J">I. Ben Mansour†, <span class="me">I. Alaya</span>, M. Tagina. Design of cooperative OpenMP-based metaheuristic approach for multiobjective knapsack problem. <em>IADIS Int. J. on Computer Science and Information Systems</em>, 15, 2021.</li>
+      <li data-k="J">I. Ben Mansour†, <span class="me">I. Alaya</span>, M. Tagina. A gradual weight-based ant colony approach for solving the multiobjective multidimensional knapsack problem. <em>Evolutionary Intelligence</em>, 2019.</li>
+      <li data-k="J"><span class="me">I. Alaya</span>, C. Solnon, K. Ghédira. Optimisation par colonies de fourmis pour le problème du sac à dos multidimensionnel. <em>Techniques et Sciences Informatiques</em>, 26(3-4):371–390, 2007.</li>
+    </ol>
+  </div>
+
+  <div class="pubgroup">
+    <h3>Book chapter</h3>
+    <ol class="pubs">
+      <li data-k="B">I. Ben Mansour†, <span class="me">I. Alaya</span>, M. Tagina. Solving multiobjective knapsack problem using scalarizing function based local search. <em>Software Technologies</em>, CCIS 868, Springer, 2018.</li>
+    </ol>
+  </div>
+
+  <div class="pubgroup">
+    <h3>Conference papers</h3>
+    <ol class="pubs">
+      <li data-k="C">A. Krysta†, <span class="me">I. Alaya</span>, T. Cazenave. GMM-PACO: Gaussian mixture models and Pareto-based ant colony optimization for multi-objective feature selection. <em>ANTS 2026</em>.</li>
+      <li data-k="C">M. Nciri†, I. Ben Mansour, <span class="me">I. Alaya</span>, M. Tagina. A learning-augmented ant colony optimization with graph neural network algorithm for multi-objective optimization. <em>ICAART 2026</em>, 1744–1754.</li>
+      <li data-k="C"><span class="me">I. Alaya</span>, J. Sassi†, J. Balhoudi†. PACO-FS: Pareto-based ant colony optimization for feature selection. <em>ICAART 2026</em>, 4428–4435.</li>
+      <li data-k="C"><span class="me">I. Alaya</span>, I. Ben Mansour†, M. Nciri†. A graph neural network enhancing ant colony optimization for multi-objective knapsack problem. <em>IEEE ICTAI 2025</em>, Athens, 371–375.<span class="rank">CORE B</span></li>
+      <li data-k="C">S. Sammoud†, <span class="me">I. Alaya</span>, M. Tagina. A new metaheuristic inspired by acoustic communication in ant colonies. <em>IEEE/ACIS SNPD 2025</em>, Busan, 49–56.</li>
+      <li data-k="C">S. Sammoud†, <span class="me">I. Alaya</span>, M. Tagina. Modifying ant colony optimization from constructive to local search based approach: application on large-scale problems. <em>KES 2025</em>, Procedia CS 270:965–974.<span class="rank">CORE B</span></li>
+      <li data-k="C">J. Sassi†, <span class="me">I. Alaya</span>. Hybrid decomposition based artificial bee colony algorithm including simulated annealing for multi-objective flexible job shop scheduling problem. <em>KES 2025</em>, Procedia CS 270:2725–2734.<span class="rank">CORE B</span></li>
+      <li data-k="C">S. Sammoud†, <span class="me">I. Alaya</span>, M. Tagina. A new ant population based improvement heuristic for solving large scale TSP. <em>ICCCI 2023</em>, CCIS 1864, Springer.<span class="rank">CORE B</span></li>
+      <li data-k="C">S. Sammoud†, <span class="me">I. Alaya</span>. A new ant colony optimization metaheuristic based on pheromone guided local search instead of constructive approach. <em>GECCO 2022</em>, ACM, 13–21.<span class="rank">CORE A</span></li>
+      <li data-k="C">I. Ben Mansour†, <span class="me">I. Alaya</span>, M. Tagina. Indicator weighted based multi-objective approach using self-adaptive neighborhood operator. <em>KES 2021</em>, Procedia CS, 338–347.<span class="rank">CORE B</span></li>
+      <li data-k="C">M. Bouzid†, <span class="me">I. Alaya</span>, M. Tagina. Guided bee colony algorithm applied to the daily car pooling problem. <em>ICSOFT 2021</em>.</li>
+      <li data-k="C">J. Sassi†, <span class="me">I. Alaya</span>, M. Tagina. Bee-route: a bee algorithm for the multi-objective vehicle routing problem. <em>ICSOFT 2020</em>, 307–318.</li>
+      <li data-k="C">M. Bouzid†, <span class="me">I. Alaya</span>, M. Tagina. A bee colony optimization algorithm for the long-term car-pooling problem. <em>ICSOFT 2020</em>, 319–327.</li>
+      <li data-k="C">I. Ben Mansour†, <span class="me">I. Alaya</span>, M. Tagina. A new parallel hybrid multiobjective ant colony algorithm based on OpenMP. <em>Int. Conf. on Applied Computing 2020</em>.</li>
+      <li data-k="C">W. Zouari†, <span class="me">I. Alaya</span>, M. Tagina. A new hybrid ant colony algorithm for the traveling thief problem. <em>GECCO 2019 Companion</em>, ACM.<span class="rank">CORE A</span></li>
+      <li data-k="C">I. Ben Mansour†, <span class="me">I. Alaya</span>, M. Tagina. Chebyshev-based iterated local search for multi-objective optimization. <em>IEEE ICCP 2017</em>, 163–170.</li>
+      <li data-k="C">I. Ben Mansour†, <span class="me">I. Alaya</span>, M. Tagina. A min-max Tchebycheff based local search approach for MOMKP. <em>ICSOFT 2017</em>.<span class="rank">CORE B</span></li>
+      <li data-k="C">W. Zouari†, <span class="me">I. Alaya</span>, M. Tagina. A hybrid ant colony algorithm with a local search for the strongly correlated knapsack problem. <em>IEEE/ACS AICCSA 2017</em>.</li>
+      <li data-k="C">I. Ben Mansour†, <span class="me">I. Alaya</span>. Indicator based ant colony optimization for multi-objective knapsack problem. <em>KES 2015</em>, Procedia CS 60:448–457.<span class="rank">CORE B</span></li>
+      <li data-k="C">W. Nakbi†, <span class="me">I. Alaya</span>, W. Zouari†. A hybrid Lagrangian search ant colony optimization algorithm for the multidimensional knapsack problem. <em>KES 2015</em>, Procedia CS, 1109–1119.<span class="rank">CORE B</span></li>
+      <li data-k="C"><span class="me">I. Alaya</span>, C. Solnon, K. Ghédira. Ant colony optimization for multi-objective optimization problems. <em>IEEE ICTAI 2007</em>, 450–457.<span class="rank">CORE B</span></li>
+      <li data-k="C"><span class="me">I. Alaya</span>, C. Solnon, K. Ghédira. Ant algorithm for the multi-dimensional knapsack problem. <em>BIOMA 2004</em>, 63–72.</li>
+    </ol>
+  </div>
+
+  <div class="pubgroup">
+    <h3>Preprint</h3>
+    <ol class="pubs">
+      <li data-k="P">M. Mlaweh†, T. Cazenave, <span class="me">I. Alaya</span>. BeeRNA: tertiary structure-based RNA inverse folding using artificial bee colony. <a href="https://arxiv.org/abs/2511.21781">arXiv:2511.21781</a>, 2025.</li>
+    </ol>
+  </div>
+
+  <div class="pubgroup">
+    <h3>Other communications and thesis</h3>
+    <ol class="pubs">
+      <li data-k="O">I. Ben Mansour†, <span class="me">I. Alaya</span>. A Pareto LS-ACO algorithm for multi-objective knapsack problem. <em>META 2012</em>.</li>
+      <li data-k="O"><span class="me">I. Alaya</span>, C. Solnon, K. Ghédira. An ACO algorithm for the multi-objective knapsack problem. <em>MOPGP 2010</em>.</li>
+      <li data-k="O"><span class="me">I. Alaya</span>, C. Solnon, K. Ghédira. Algorithme fourmi hybride pour le sac à dos multidimensionnel. <em>META 2006</em>.</li>
+      <li data-k="O"><span class="me">I. Alaya</span>, C. Solnon, K. Ghédira. Algorithme fourmis avec différentes stratégies phéromonales pour le sac à dos multidimensionnel. <em>MHOSI 2005</em>.</li>
+      <li data-k="O"><span class="me">I. Alaya</span>, O. Sammoud, M. Hammami, K. Ghédira. Ant colony optimization for the k-graph partitioning problem. <em>TJASST 2003</em>.</li>
+      <li data-k="O"><span class="me">I. Alaya</span>. Optimisation multi-objectif par colonies de fourmis : cas des problèmes de sac à dos. PhD thesis, Université Lyon 1 and University of Manouba, 2009.</li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.rows{display:grid;gap:0}
+.row{display:grid;grid-template-columns:1fr;gap:2px;padding:12px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+@media(min-width:640px){.row{grid-template-columns:168px minmax(0,1fr);gap:20px}}
+.row dt{color:var(--muted);font-size:.86rem;letter-spacing:.02em}
+.row dd{margin:0;font-size:.94rem}
+dl{margin:0}
+</style>
+<section id="service">
+  <h2>Service</h2>
+  <dl class="rows">
+    <div class="row"><dt>Journal reviewing</dt><dd>IEEE Transactions on Evolutionary Computation, IEEE Transactions on Artificial Intelligence, Swarm and Evolutionary Computation, Applied Soft Computing, Future Generation Computer Systems, Evolving Systems, Information and Software Technology, Computers &amp; Security, Results in Engineering, Computer, Vietnam Journal of Computer Science, International Journal of Swarm Intelligence, among others.</dd></div>
+    <div class="row"><dt>Programme committees</dt><dd>GECCO, every year since 2018. PPSN 2026. IEEE AMCAI 2023, 2025, 2026. CNIA 2025. IEEE ICMLA 2016–2020. IEEE/ACS AICCSA 2017, 2018.</dd></div>
+    <div class="row"><dt>Session chair</dt><dd>ANTS 2026, International Conference on Swarm Intelligence — Oral Session 3.</dd></div>
+    <div class="row"><dt>Invited talk</dt><dd>Distinguished keynote speaker, Women in Data Science — Tunisian Women and Data + AI Summit, 2022: <em>Nature Inspired Intelligence and Applications: Focus on Transportation and Scheduling Problems</em>.</dd></div>
+    <div class="row"><dt>Projects</dt><dd>Member of SAMQAE (with Quandela and Thales) and TREES (with Orange and CNAM), both at LAMSADE.</dd></div>
+  </dl>
+</section>
+
+<section id="teaching">
+  <h2>Teaching</h2>
+  <dl class="rows">
+    <div class="row"><dt>Master 1</dt><dd>Combinatorial optimization (lectures and exercise classes), since 2024–25</dd></div>
+    <div class="row"><dt>Licence 3</dt><dd>Machine learning, since 2026–27 · Object-oriented programming, since 2024–25</dd></div>
+    <div class="row"><dt>Licence 2</dt><dd>Introduction to artificial intelligence, since 2026–27 · Object-oriented programming, algorithms and data structures</dd></div>
+    <div class="row"><dt>Responsibilities</dt><dd>Head of the second year of the MIAGE bachelor's programme at Paris Nanterre; chair of its examination board. Previously head of the Artificial Intelligence track at ENSI, Tunisia (2014–2016).</dd></div>
+  </dl>
+</section>
+
+<style>
+.contact p{margin:0 0 10px;font-size:.95rem}
+.contact .addr{color:var(--muted);font-size:.9rem;line-height:1.5}
+footer{padding:30px 0 0;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line);margin-top:36px}
+</style>
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p><a href="mailto:ialaya@parisnanterre.fr">ialaya@parisnanterre.fr</a> · <a href="mailto:ines.alaya@dauphine.psl.eu">ines.alaya@dauphine.psl.eu</a></p>
+  <p class="addr">
+    Université Paris Nanterre — UFR SEGMI<br>
+    200 avenue de la République, 92001 Nanterre Cedex, France<br><br>
+    LAMSADE — Université Paris Dauphine – PSL<br>
+    Place du Maréchal de Lattre de Tassigny, 75016 Paris, France
+  </p>
+  <p style="margin-top:14px"><a href="https://www.lamsade.dauphine.fr/en/people/detail-cv/profile/ines-alaya.html">LAMSADE profile</a></p>
+</section>
+
+<footer>Last updated December 2026.</footer>
+
+</main>
+</div>
+</body>
+</html>
